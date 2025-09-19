@@ -1,0 +1,32 @@
+#layout4{
+    border: 2px solid black;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    width: 720px;
+}
+
+#layout4 img{
+    width: 44px;
+    border-radius: 50%;
+    filter:opacity(50%)
+}
+
+#layout4 #main_pic{
+    width: 72px;
+    filter: none;
+}
+
+#layout4 button{
+    background-color: transparent;
+    border: 0px;
+    font-weight: 1000;
+}
+
+#author_pic{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: min-content;
+    margin: 10px auto;
+}

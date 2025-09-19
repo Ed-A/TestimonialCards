@@ -1,0 +1,23 @@
+#layout2 img{
+    width: 72px;
+    border-radius: 50%;
+}
+
+#layout2{
+    width: 400px;
+    padding: 28px;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: auto;
+    height: min-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin: auto 0;
+}
+
+#layout2 p{
+    margin: 0 0 20px 0;
+    font-weight: 500;
+    font-style: italic;
+}

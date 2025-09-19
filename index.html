@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Cards</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style3.css">
+    <link rel="stylesheet" href="style4.css">
+    <style>
+        *{
+            font-family: 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        #author_div{
+            display: flex;
+            flex-direction: row;
+            padding: 0px 16px;
+            width: 348px;
+            gap: 16px;
+        }
+
+        #name_title{
+            display: flex;
+            flex-direction: column;
+            margin-top: auto;
+            margin-bottom: auto;
+        }
+
+        #author_name{
+            font-size: large;
+        }
+        
+        p{
+            font-style: italic;
+        }
+
+        #testimonial_container1{
+            display: flex;
+            justify-content: space-evenly;
+            height: min-content;
+        }
+        .testimonial_container2{
+            width: min-content;
+            margin: 0 auto;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <div id="testimonial_container1">
+    <div id="layout1">
+        <p>"Wubba lubba dub-dub! This frontend is schwifty as hell, Morty. I mean, the DOM manipulation alone? Top-tier. If you’re not hiring this dev, you’re dumber than a Jerry, and trust me—nobody wants that."</p>
+        <span id="arrow"></span>
+        <div id="author_div">
+            <img src="https://wallpapers-clan.com/wp-content/uploads/2022/10/rick-sanchez-pfp-21.jpg" alt="Rick Sanchez with shades">
+            <div id="name_title">
+                <span id="author_name">Rick Sanchez</span>
+                <span id="author_title">The Smartest Man in the Universe</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="layout2">
+        <p>
+            "Aw geez, I-I mean, it just looks so clean, y’know? The buttons, the animations—th-they just, like, work. I’d totally, um, use this site without even complaining to Rick about it. That’s how good it is!"
+        </p>
+        <div id="author_div">
+            <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/365e5edb-7b7f-415a-81c7-a848936e9e38.__CR0,0,300,300_PT0_SX300_V1___.jpg" alt="Rick Sanchez with shades">
+            <div id="name_title">
+                <span id="author_name">Morty Smith</span>
+                <span id="author_title">Portal Gun Intern</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="testimonial_container2">
+    <div id="layout3">
+        <img src="https://i.pinimg.com/736x/72/c3/3b/72c33b5df086100cfcd1c29aa02020b6.jpg" alt="">
+        <div id="container">
+            <div id="name_title">
+                <span id="author_rating">⭐⭐⭐⭐⭐</span>
+                <span id="author_name">Jerry Smith</span>
+                <span id="author_title">Unemployed Dad (Part-Time Simpleton)</span>
+            </div>
+            <p>"Wow, this site actually works when I click things. I don’t usually understand technology, but even I can navigate it. That’s… that’s something, right?"</p>
+        </div>
+    </div>
+</div>
+<div class="testimonial_container2">
+    <div id="layout4">
+        <p>"I’m Mr. Meeseeks, look at meee! This frontend achieves everything it sets out to do! Existence is pain, but at least using this website isn’t!"</p>
+        <div id="author_pic">
+            <button> &#8826; </button>
+            <img src="https://pm1.aminoapps.com/6471/3f595a428938815dd148e69317e6f006a3d1e14f_00.jpg" alt="" id="left_pic">
+            <img src="https://i1.sndcdn.com/artworks-000252957389-dn801v-t500x500.jpg" alt="" id="main_pic">
+            <img src="https://static.wikia.nocookie.net/rickandmorty/images/1/1b/Squanchie_squanching_in_the_closet.png" alt="" id="right_pic">
+            <button> &#8827; </button>
+        </div>
+        <span id="author_name">Mr. Meeseeks</span>
+    </div>
+</div>
+</body>
+</html>
